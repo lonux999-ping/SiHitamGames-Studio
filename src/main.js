@@ -33,7 +33,7 @@ function esc(value) {
 
 function thumbMarkup(game) {
   if (game.thumbnail) {
-    return `<img src="${BASE}${game.thumbnail}" alt="${esc(game.title)} — thumbnail" loading="lazy" />`;
+    return `<img src="${BASE}${game.thumbnail}" alt="${esc(game.title)} — thumbnail" loading="eager" decoding="async" />`;
   }
   return '<div class="thumb-placeholder" aria-hidden="true"><span>WIP PROTOTYPE</span></div>';
 }
@@ -81,7 +81,7 @@ function openModal(id) {
     modalGallery.innerHTML = game.screenshots
       .map(
         (src, index) =>
-          `<img src="${BASE}${src}" alt="${esc(game.title)} — screenshot ${index + 1}" loading="lazy" />`
+          `<img src="${BASE}${src}" alt="${esc(game.title)} — screenshot ${index + 1}" loading="eager" decoding="async" />`
       )
       .join('');
   } else {
