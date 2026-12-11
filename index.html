@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SiHitamGames Studio — studio game indie Indonesia berbasis pixel art dan retro-modern. Berdiri sejak 2024." />
+  <title>SiHitamGames Studio | Indie Game Developer since 2024</title>
+  <link rel="icon" type="image/webp" href="./assets/logo/sihitam-logo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+<body class="crt-active">
+
+  <!-- HUD Header -->
+  <header>
+    <div class="brand">
+      <img class="brand-logo" src="./assets/logo/sihitam-logo.webp" alt="Logo SiHitamGames Studio" width="30" height="30" />
+      <span>SiHitamGames</span>
+    </div>
+    <nav>
+      <a href="#games" class="sfx-hover">GAMES</a>
+      <a href="#about" class="sfx-hover">STUDIO</a>
+      <a href="#contact" class="sfx-hover">CONTACT</a>
+    </nav>
+    <div class="hud-controls">
+      <button id="toggleSfx" class="sfx-click" type="button">SFX: ON</button>
+      <button id="toggleCrt" class="sfx-click" type="button">CRT: ON</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="avatar-frame">
+      <img class="hero-logo" src="./assets/logo/sihitam-logo.webp" alt="Logo SiHitamGames Studio" width="2048" height="2048" />
+    </div>
+    <div class="est-badge"><span class="blink">■</span> EST. 2024 — INDIE GAME STUDIO</div>
+    <h1>SiHitamGames Studio</h1>
+    <p class="tagline" aria-label="Menciptakan pengalaman game indie penuh nostalgia, mekanik unik, dan jiwa retro-modern dari Indonesia.">
+      <span id="taglineText" aria-hidden="true">Menciptakan pengalaman game indie penuh nostalgia, mekanik unik, dan jiwa retro-modern dari Indonesia.</span><span class="caret" aria-hidden="true"></span>
+    </p>
+    <a href="#games" class="pixel-btn sfx-click">▶ EXPLORE GAMES</a>
+  </section>
+
+  <!-- Games Portfolio -->
+  <section id="games" class="container">
+    <div class="section-title">
+      <h2>[ GAME ARCHIVE ]</h2>
+    </div>
+
+    <div class="filter-bar">
+      <button class="pixel-btn secondary active sfx-click" data-filter="all" type="button">ALL GAMES</button>
+      <button class="pixel-btn secondary sfx-click" data-filter="released" type="button">RELEASED</button>
+      <button class="pixel-btn secondary sfx-click" data-filter="dev" type="button">IN DEV</button>
+    </div>
+
+    <div class="game-grid" id="gameGrid">
+      <!-- Di-render otomatis oleh JavaScript dari src/data/games.js -->
+    </div>
+  </section>
+
+  <!-- About Studio -->
+  <section id="about" class="container">
+    <div class="section-title">
+      <h2>[ STUDIO STATS ]</h2>
+    </div>
+    <div class="pixel-box" style="padding: 30px;">
+      <div class="about-grid">
+        <div>
+          <h3 style="color: var(--accent-gold); font-size: 16px; margin-bottom: 15px;">ABOUT US</h3>
+          <p style="margin-bottom: 15px;">
+            <strong>SiHitamGames Studio</strong> adalah studio pengembang game independen yang berdiri sejak 2024 dan berfokus pada game 2D Pixel Art, horor interaktif, edukasi berbasis game, serta eksperimen mekanik retro yang seru dimainkan siapa saja.
+          </p>
+          <p style="color: var(--text-muted); font-size: 20px; margin-bottom: 15px;">
+            <strong>Visi:</strong> Menjadi studio game indie Indonesia yang dipercaya membuat pengalaman jujur, unik, dan menyenangkan.<br />
+            <strong>Misi:</strong> Menghadirkan game ringan, aset orisinal, dan mekanik yang mudah dinikmati siapa saja.
+          </p>
+          <p style="color: var(--accent-cyan);">
+            > Status: Ready for Publishing &amp; Collaboration! <span class="blink">_</span>
+          </p>
+        </div>
+        <div>
+          <div class="stat-row">
+            <div class="stat-label"><span>PIXEL ARTISTRY</span><span>95%</span></div>
+            <div class="stat-bar"><div class="stat-fill" style="width: 95%; background: var(--accent-gold);"></div></div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-label"><span>GAMEPLAY JUICE</span><span>90%</span></div>
+            <div class="stat-bar"><div class="stat-fill" style="width: 90%; background: var(--accent-red);"></div></div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-label"><span>COFFEE &amp; PASSION</span><span>100%</span></div>
+            <div class="stat-bar"><div class="stat-fill" style="width: 100%; background: var(--accent-cyan);"></div></div>
+          </div>
+          <div class="stat-row">
+            <div class="stat-label"><span>STUDIO SINCE</span><span>2024</span></div>
+            <div class="stat-bar"><div class="stat-fill" style="width: 100%; background: var(--accent-gold);"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="social-links">
+      <a href="https://github.com/lonux999-ping" target="_blank" rel="noopener noreferrer" class="sfx-hover">[ GITHUB ]</a>
+      <a href="#" class="sfx-hover">[ ITCH.IO ]</a>
+      <a href="#" class="sfx-hover">[ STEAM ]</a>
+      <a href="#" class="sfx-hover">[ YOUTUBE ]</a>
+      <a href="#" class="sfx-hover">[ DISCORD ]</a>
+    </div>
+    <p>© 2026 SiHitamGames Studio. Berdiri sejak 2024. Built for GitHub Pages.</p>
+  </footer>
+
+  <!-- Modal Detail Game -->
+  <div class="modal-backdrop" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content" tabindex="-1">
+      <h3 id="modalTitle" style="color: var(--accent-gold); margin-bottom: 15px;">Game Title</h3>
+      <p id="modalGenre" style="color: var(--accent-cyan); font-size: 18px; margin-bottom: 15px;">Genre • Year</p>
+      <div class="modal-gallery" id="modalGallery"></div>
+      <p id="modalDesc" style="margin-bottom: 25px;">Deskripsi lengkap game...</p>
+      <div class="modal-actions">
+        <button class="pixel-btn secondary sfx-click" id="closeModal" type="button">CLOSE [X]</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" id="modalGitHub" class="pixel-btn secondary sfx-click">GITHUB ⌥</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" id="modalLink" class="pixel-btn sfx-click">PLAY NOW ▶</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
