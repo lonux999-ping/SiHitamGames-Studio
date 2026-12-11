@@ -1,7 +1,9 @@
 import { games, statusLabel } from './data/games.js';
 import { playHover, playClick, isSfxEnabled, setSfxEnabled } from './utils/sound.js';
 
-const BASE = import.meta.env.BASE_URL;
+// `import.meta.env` hanya ada saat dijalankan lewat Vite. Fallback './'
+// membuat halaman tetap berfungsi jika index.html di-host langsung dari root repo.
+const BASE = (import.meta.env && import.meta.env.BASE_URL) || './';
 
 const grid = document.getElementById('gameGrid');
 const modal = document.getElementById('gameModal');

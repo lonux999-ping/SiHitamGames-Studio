@@ -43,29 +43,28 @@ sihitamgames-web/
 ├── vite.config.js              # base: './' untuk GitHub Pages subpath
 ├── package.json
 ├── package-lock.json
-├── public/
-│   └── assets/
-│       ├── logo/
-│       │   └── sihitam-logo.webp
-│       └── games/
-│           ├── who-am-i/
-│           │   ├── poster.webp
-│           │   ├── title-screen.webp
-│           │   ├── corridor.webp
-│           │   ├── middle-room.webp
-│           │   ├── question-paper.webp
-│           │   └── walkway.webp
-│           ├── rempah/
-│           │   ├── rempah-1.webp
-│           │   ├── rempah-2.webp
-│           │   └── rempah-3.webp
-│           ├── beach-rash-quiz-kart/
-│           │   ├── poster.webp
-│           │   └── screenshot-1..3.webp
-│           └── wiratama/
-│               ├── poster.webp
-│               ├── menu.webp
-│               └── screenshot-1..9.webp
+├── assets/                     # aset statis (dev, build, dan root deploy)
+│   ├── logo/
+│   │   └── sihitam-logo.webp
+│   └── games/
+│       ├── who-am-i/
+│       │   ├── poster.webp
+│       │   ├── title-screen.webp
+│       │   ├── corridor.webp
+│       │   ├── middle-room.webp
+│       │   ├── question-paper.webp
+│       │   └── walkway.webp
+│       ├── rempah/
+│       │   ├── rempah-1.webp
+│       │   ├── rempah-2.webp
+│       │   └── rempah-3.webp
+│       ├── beach-rash-quiz-kart/
+│       │   ├── poster.webp
+│       │   └── screenshot-1..3.webp
+│       └── wiratama/
+│           ├── poster.webp
+│           ├── menu.webp
+│           └── screenshot-1..9.webp
 └── src/
     ├── main.js                 # render kartu, filter, modal, SFX
     ├── data/
@@ -109,14 +108,14 @@ Contoh menambah game:
 
 Langkah:
 
-1. Simpan gambar ke `public/assets/games/<id>/` (webp/png/jpg, disarankan webp agar ringan).
+1. Simpan gambar ke `assets/games/<id>/` (webp/png/jpg, disarankan webp agar ringan).
 2. Tambahkan objek game ke array `games` di `src/data/games.js`.
 3. Jalankan `npm run dev` untuk cek, lalu `npm run build`.
 4. Filter otomatis mendeteksi `status`: `released` → badge hijau, `dev` → badge merah.
 
 Aturan path:
 
-- Path di `games.js` **relatif ke folder `public/`**, tanpa slash di depan (mis. `assets/...`).
+- Path di `games.js` **relatif ke root proyek**, tanpa slash di depan (mis. `assets/...`).
 - Jangan pakai `/assets/...` absolut — akan rusak saat hosting di subpath GitHub Pages.
 - `thumbnail` bisa `null` untuk memakai placeholder CSS (bergaya pixel).
 
@@ -181,9 +180,11 @@ Semua tautan tersebut ada di footer dan di kartu profil developer pada section `
 
 ## Catatan Aset
 
-Seluruh aset visual (logo, poster, dan screenshot) berada di folder ini dan sudah disalin ke `public/assets/` dengan nama file bersih (tanpa spasi) agar aman untuk URL. Format **WebP** dipakai untuk menjaga ukuran ringan; browser modern mendukung WebP.
+Seluruh aset visual (logo, poster, dan screenshot) berada di `assets/` dengan nama file bersih (tanpa spasi) agar aman untuk URL. Format **WebP** dipakai untuk menjaga ukuran ringan; browser modern mendukung WebP.
 
-Jika menambahkan game baru, tempatkan asetnya di `public/assets/games/<id>/` dan perbarui `games.js`.
+Folder `assets/` sengaja diletakkan di root agar halaman tetap berfungsi ketika GitHub Pages men-deploy langsung dari root repository. Saat `npm run build`, aset disalin ke `dist/assets/` oleh konfigurasi Vite.
+
+Jika menambahkan game baru, tempatkan asetnya di `assets/games/<id>/` dan perbarui `games.js`.
 
 ---
 

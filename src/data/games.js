@@ -2,13 +2,13 @@
  * DATABASE PORTOFOLIO SIHITAMGAMES STUDIO
  * ------------------------------------------------------------------
  * Tambah game baru cukup menambah satu objek ke array `games`.
- * - `thumbnail`  : path relatif ke folder `public/` (tanpa titik depan).
+ * - `thumbnail`  : path relatif ke root proyek (tanpa titik depan).
  *                   Kalau kosong (null), kartu memakai placeholder CSS.
  * - `screenshots`: gallery di modal (disarankan 4–8 gambar).
  * - `credit`     : opsional, keterangan kolaborator yang tampil di modal.
  * - `links.play` : tombol PLAY NOW (itch.io / Steam / Google Play / repo).
  * - `links.github`: tombol GITHUB di modal.
- * Semua path aset harus ada di `public/assets/...`.
+ * Semua path aset harus ada di `assets/...`.
  */
 
 export const games = [
