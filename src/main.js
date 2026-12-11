@@ -1,11 +1,5 @@
 import { games, statusLabel } from './data/games.js';
-import {
-  playHover,
-  playClick,
-  playToggle,
-  isSfxEnabled,
-  setSfxEnabled
-} from './utils/sound.js';
+import { playHover, playClick, isSfxEnabled, setSfxEnabled } from './utils/sound.js';
 
 const BASE = import.meta.env.BASE_URL;
 
@@ -19,7 +13,6 @@ const modalLink = document.getElementById('modalLink');
 const modalGitHub = document.getElementById('modalGitHub');
 const closeModalBtn = document.getElementById('closeModal');
 const toggleSfxBtn = document.getElementById('toggleSfx');
-const toggleCrtBtn = document.getElementById('toggleCrt');
 
 let lastFocused = null;
 
@@ -75,7 +68,9 @@ function openModal(id) {
   lastFocused = document.activeElement;
 
   modalTitle.textContent = game.title;
-  modalGenre.textContent = `${game.genre} • ${game.year} • ${statusLabel[game.status]}`;
+  modalGenre.textContent = `${game.genre} • ${game.year} • ${statusLabel[game.status]}${
+    game.credit ? ` • ${game.credit}` : ''
+  }`;
 
   if (game.screenshots && game.screenshots.length > 0) {
     modalGallery.innerHTML = game.screenshots
@@ -151,13 +146,6 @@ toggleSfxBtn.addEventListener('click', () => {
   toggleSfxBtn.classList.toggle('off', !next);
 });
 
-toggleCrtBtn.addEventListener('click', () => {
-  const active = document.body.classList.toggle('crt-active');
-  toggleCrtBtn.textContent = `CRT: ${active ? 'ON' : 'OFF'}`;
-  toggleCrtBtn.classList.toggle('off', !active);
-  if (active) playToggle();
-});
-
 // Audio UX: hover per elemen, click per tombol/tautan
 let lastHoverTarget = null;
 document.addEventListener(
@@ -172,7 +160,7 @@ document.addEventListener(
 );
 
 document.addEventListener('click', (event) => {
-  if (event.target.closest('#toggleSfx, #toggleCrt')) return;
+  if (event.target.closest('#toggleSfx')) return;
   if (event.target.closest('a, button')) playClick();
 });
 

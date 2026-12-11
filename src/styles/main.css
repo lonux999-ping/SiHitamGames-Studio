@@ -29,19 +29,6 @@ body {
   background-position: 0 0, 20px 20px;
 }
 
-/* CRT Scanline Effect */
-body.crt-active::after {
-  content: " ";
-  display: block;
-  position: fixed;
-  top: 0; left: 0; bottom: 0; right: 0;
-  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.35) 50%), 
-              linear-gradient(90deg, rgba(255, 0, 0, 0.04), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.04));
-  z-index: 9999;
-  background-size: 100% 4px, 6px 100%;
-  pointer-events: none;
-}
-
 body.modal-open {
   overflow: hidden;
 }
@@ -434,6 +421,36 @@ nav a:hover {
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 30px;
   align-items: center;
+}
+
+.dev-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dev-handle {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 10px;
+  color: var(--accent-gold);
+  background: rgba(255, 190, 11, 0.08);
+  border: 2px solid var(--accent-gold);
+  padding: 7px 9px;
+}
+
+.dev-socials a {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 10px;
+  color: var(--accent-cyan);
+  text-decoration: none;
+  border: 2px solid var(--accent-cyan);
+  padding: 7px 9px;
+}
+
+.dev-socials a:hover {
+  background: var(--accent-cyan);
+  color: #0f0e17;
 }
 
 .stat-row {

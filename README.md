@@ -55,12 +55,19 @@ sihitamgames-web/
 │           │   ├── middle-room.webp
 │           │   ├── question-paper.webp
 │           │   └── walkway.webp
-│           └── rempah/
-│               ├── rempah-1.webp
-│               ├── rempah-2.webp
-│               └── rempah-3.webp
+│           ├── rempah/
+│           │   ├── rempah-1.webp
+│           │   ├── rempah-2.webp
+│           │   └── rempah-3.webp
+│           ├── beach-rash-quiz-kart/
+│           │   ├── poster.webp
+│           │   └── screenshot-1..3.webp
+│           └── wiratama/
+│               ├── poster.webp
+│               ├── menu.webp
+│               └── screenshot-1..9.webp
 └── src/
-    ├── main.js                 # render kartu, filter, modal, SFX, toggle CRT
+    ├── main.js                 # render kartu, filter, modal, SFX
     ├── data/
     │   └── games.js            # DATABASE game (mudah diubah)
     ├── styles/
@@ -117,12 +124,12 @@ Aturan path:
 
 ## Fitur
 
-- **Navbar HUD** dengan logo, navigasi, dan toggle SFX/CRT.
+- **Navbar HUD** dengan logo, navigasi, dan toggle SFX.
 - **Hero** dengan logo studio, badge `EST. 2024`, dan CTA arcade.
 - **Game archive** berbasis data, filter `ALL / RELEASED / IN DEV`, kartu bergaya cartridge.
 - **Modal detail RPG** dengan galeri screenshot, deskripsi, tombol PLAY NOW, dan GitHub.
 - **Web Audio API**: efek hover/click 8-bit tanpa file audio, tombol SFX ON/OFF.
-- **CRT scanline toggle** (`CRT: ON/OFF`).
+- **Profil developer** dengan info mahasiswa semester akhir, indie game developer, dan sosial media IG / Threads / TikTok `@unissinformatika_23`.
 - **Responsif** di mobile (360px), tablet (768px), dan desktop (1440px).
 - Semua gambar memakai `image-rendering: pixelated`.
 
@@ -154,10 +161,21 @@ Aturan path:
 Link GitHub di halaman ini memakai akun `lonux999-ping`:
 
 - Footer: `https://github.com/lonux999-ping`
-- WHO AM I? → `https://github.com/lonux999-ping/WHO-AM-I-Horror-Quiz`
 - REREMPAH → `https://github.com/lonux999-ping`
 
-Tombol ITCH.IO / STEAM / YOUTUBE / DISCORD di footer masih placeholder (`#`). Ganti `href` di `index.html` dengan URL resmi masing-masing saat akun sudah dibuat.
+Tombol **PLAY NOW** mengarah langsung ke game yang sudah live:
+
+- WHO AM I? → `https://lonux999-ping.github.io/WHO-AM-I-Horror-Quiz/`
+- Beach Rash Quiz Kart → `https://lonux999-ping.github.io/Beach-Rush-Quiz-Kart/`
+- WIRATAMA: Jawara Nusantara → `https://lonux999-ping.github.io/WIRATAMA-Jawara-Nusantara-3D-Martial-Arts-Action-Game/`
+
+Sosial media developer memakai handle `@unissinformatika_23`:
+
+- Instagram: `https://www.instagram.com/unissinformatika_23`
+- Threads: `https://www.threads.net/@unissinformatika_23`
+- TikTok: `https://www.tiktok.com/@unissinformatika_23`
+
+Semua tautan tersebut ada di footer dan di kartu profil developer pada section `#about` di `index.html`.
 
 ---
 

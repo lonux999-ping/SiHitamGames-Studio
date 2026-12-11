@@ -50,11 +50,6 @@ export function playClick() {
   setTimeout(() => playTone(880, 'square', 0.1, 0.07), 60);
 }
 
-export function playToggle() {
-  playTone(440, 'square', 0.06, 0.07);
-  setTimeout(() => playTone(660, 'square', 0.09, 0.07), 55);
-}
-
 export function isSfxEnabled() {
   return enabled;
 }
